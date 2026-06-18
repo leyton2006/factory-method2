@@ -1,0 +1,14 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos compilados
+dist/
+
+# Logs
+*.log
+
+# Configuración local de VS Code
+.vscode/
+
+# Variables de entorno
+.env
